@@ -6,15 +6,14 @@
 // extra words/phrases a visitor might type that don't appear in the question itself.
 (function () {
   var FAQS = [
-    // New Year Reset Bootcamp, now Reset 30 (admissions 15 to 30 Nov 2026),
-    // the last of the three: first, so it shows as a suggested question when
-    // the bot opens. Remove these entries after 30 Nov. Older 'reset 45' and
-    // 'reset 60' keywords stay so anyone asking about them learns Reset 30 is open.
+    // IAAJ Flexi, New Year 2027 batch (starts 5 Jan): first, so it shows as a
+    // suggested question when the bot opens. Old 'reset' and 'bootcamp'
+    // keywords stay so anyone asking about the Reset bootcamps learns about Flexi.
     {
-      q: 'What is Reset 30?',
-      a: 'Our New Year Reset Bootcamp: 30 days to lose fat and rebuild your habits before New Year. You get a nutrition plan, a workout plan, daily WhatsApp group support, a weekly group call and a welcome kit. It starts the day you join, and admissions close on 30 November. (Reset 60 and Reset 30 have closed.)',
-      keywords: ['what is reset', 'about reset', 'reset 30', 'reset30', 'reset 45', 'reset45', 'bootcamp', 'boot camp', '30 day', '30 days', '45 day', '45 days', '60 day program', '60 day bootcamp', 'thirty day', 'forty five day', 'new year'],
-      link: { text: 'Join Reset 30', href: 'index.html' }
+      q: 'What is IAAJ Flexi?',
+      a: 'Our New Year batch: a 90-day hormonal fat loss group program for women with PCOS, thyroid or stubborn weight. You get your own nutrition and workout plan, daily monitoring (our nutritionist reviews your daily update and replies once a day), weekly plan changes, a monthly progress review and a WhatsApp group with your whole batch. 30 seats, starting 5 January. (The Reset bootcamps have closed.)',
+      keywords: ['what is flexi', 'flexi', 'iaaj flexi', 'flexi plan', 'new year batch', 'new year', 'group batch', 'batch', 'what is reset', 'reset 30', 'reset 45', 'reset 60', 'reset', 'bootcamp', 'boot camp'],
+      link: { text: 'See IAAJ Flexi', href: 'index.html#flexi' }
     },
     {
       // Second, so BLESS 90 shows as a suggested question alongside the Reset.
@@ -32,7 +31,7 @@
     },
     {
       q: 'Is this paid?',
-      a: "Yes. BLESS 90, our one-to-one coaching, starts at 6,667 a month, and the Reset 30 bootcamp is 5,999 for 30 days. Ask about either one and we will explain what fits you best.",
+      a: "Yes. IAAJ Flexi, our 90-day group batch, is 11,999 (early bird 10,999 for the first 10 seats, till 25 December). BLESS 90, our one-to-one coaching, starts at 6,667 a month. Ask about either one and we will explain what fits you best.",
       keywords: ['cost', 'price', 'pricing', 'fee', 'money', 'free', 'charges', 'how much does it cost']
     },
     {
@@ -49,26 +48,31 @@
       link: { text: 'See all BLESS 90 plans', href: 'program.html' }
     },
     {
-      q: 'How much does Reset 30 cost?',
-      a: 'The Reset 30 bootcamp price is 5,999 for the full 30 days, paid once at signup. That is about 200 a day.',
-      keywords: ['reset 30 cost', 'reset 30 price', 'reset 30 fee', 'reset 45 cost', 'reset 45 price', 'reset 45 fee', 'how much is the bootcamp', 'how much is reset 30', 'how much is reset 45', '5999', '5,999', '7999', '7,999', 'reset 60 cost', 'reset 60 price', 'reset 60 fee', 'reset price', 'reset cost', 'reset fee', 'cost of reset', 'price of reset', 'how much is reset', 'bootcamp price', 'bootcamp cost', 'bootcamp fee', '9999', '9,999']
+      q: 'How much does IAAJ Flexi cost?',
+      a: 'IAAJ Flexi is 11,999 for 90 days, about 4,000 a month, paid in full before your plan is built. Early bird: 10,999 for the first 10 seats, till 25 December. There are no monthly instalments on Flexi.',
+      keywords: ['flexi cost', 'flexi price', 'flexi fee', 'how much is flexi', 'early bird', '11999', '11,999', '10999', '10,999', 'batch price', 'batch cost', 'reset price', 'reset cost', 'bootcamp price', 'bootcamp cost', 'how much is the bootcamp']
     },
     {
-      q: 'When does Reset 30 start and finish?',
-      a: 'You start the day you join. Admissions close on 30 November, so everyone finishes before New Year, even the last person to join.',
-      keywords: ['reset start', 'reset end', 'reset dates', 'when does reset', 'when does the bootcamp', 'last date', 'deadline', 'admissions close', '30 november', '15 november', '30 october', 'when can i start reset']
+      q: 'What is daily monitoring in Flexi?',
+      a: 'Every day you send one update on WhatsApp with your meals, steps, water and weight. Our nutritionist reviews it and replies once a day with corrections and guidance. For unlimited one-to-one support through the day, BLESS 90 is the right program.',
+      keywords: ['daily monitoring', 'monitoring', 'daily update', 'nutritionist reply', 'how often', 'support in flexi', 'flexi support']
     },
     {
-      q: 'I have PCOS or thyroid. Is Reset 30 right for me?',
-      a: 'Reset 30 is a group program for general fat loss. If you have PCOS, PCOD or a thyroid condition, your hormones need a plan built for your body, so BLESS 90 is the right program for you.',
-      keywords: ['pcos reset', 'reset pcos', 'thyroid reset', 'reset thyroid', 'pcod reset', 'reset pcod', 'bootcamp pcos', 'pcos bootcamp'],
+      q: 'Flexi or BLESS 90, which is right for me?',
+      a: 'Flexi is a group batch with your own plans and one review and reply every day. BLESS 90 is one-to-one coaching with direct WhatsApp support, daily meal check-ins and weekly call reviews. Within your first 30 days on Flexi you can upgrade to BLESS 90, and your full Flexi fee is adjusted against it.',
+      keywords: ['flexi or bless', 'difference between flexi', 'flexi vs bless', 'which program', 'which plan', 'upgrade', 'flexi difference'],
       link: { text: 'See BLESS 90', href: 'program.html' }
     },
     {
-      q: 'How do I join Reset 30?',
-      a: 'Tap Join Reset 30 on our homepage. It opens WhatsApp with your message ready, and the team will send your payment link and get you started.',
-      keywords: ['join reset', 'join the reset', 'how to join reset', 'enroll reset', 'enrol reset', 'sign up reset', 'join bootcamp', 'join the bootcamp', 'pay for reset'],
-      link: { text: 'Go to Reset 30', href: 'index.html' }
+      q: 'When does the Flexi batch start?',
+      a: 'The New Year batch starts on Monday, 5 January 2027. There are only 30 seats, and a seat is confirmed once payment is done. You get one pause of up to 7 days for travel or illness.',
+      keywords: ['flexi start', 'when does flexi', 'start date', 'batch start', 'when does the batch', 'last date', 'deadline', 'seats', 'pause', '5 january', 'when can i start']
+    },
+    {
+      q: 'How do I join IAAJ Flexi?',
+      a: 'Tap Join IAAJ Flexi on our homepage. It opens WhatsApp with your message ready, and the team will send your payment link.',
+      keywords: ['join flexi', 'how to join flexi', 'book seat', 'book a seat', 'join batch', 'join the batch', 'enroll', 'enrol', 'join reset', 'join bootcamp', 'pay for flexi'],
+      link: { text: 'Go to IAAJ Flexi', href: 'index.html#flexi' }
     },
     {
       q: 'Do you work with clients outside India?',

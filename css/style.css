@@ -586,6 +586,9 @@ p { color: var(--grey); }
 }
 .reset-hero-pcos { margin-top: var(--space-5); font-size: 0.9rem; color: rgba(255,255,255,0.7); max-width: 300px; }
 .reset-hero-pcos a { color: #fff; font-weight: 700; text-decoration: underline; }
+/* IAAJ Flexi takeover: a sentence headline, so smaller than the "Reset 30." wordmark */
+.flexi-hero h1 { font-size: clamp(2.6rem, 7vw, 5.2rem); max-width: 14ch; }
+.flexi-hero .reset-hero-pcos { max-width: 340px; }
 
 /* ---- Hero proof visual (desktop only) ----
    The headline only fills ~56% of the container at desktop width, which left

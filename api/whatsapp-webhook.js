@@ -254,8 +254,15 @@ const PURCHASE_INTENTS = [
     match: function (t) { return /(7|seven)[\s-]*day challenge/.test(t); }
   },
   {
+    // IAAJ Flexi, New Year 2027 group batch (starts 5 Jan, 30 seats).
+    // Early bird 10,999 for the first 10 seats till 25 Dec, then 11,999.
+    id: 'flexi',
+    label: 'IAAJ Flexi (New Year batch, starts 5 Jan)',
+    match: function (t) { return /\bflexi\b/.test(t); } // not 'flexible'
+  },
+  {
     // New Year Reset Bootcamp (Oct-Nov 2026): Reset 60, 45 and 30, each with
-    // its own price so the payment ping names the right plan.
+    // its own price so the payment ping names the right plan. All closed.
     id: 'reset30',
     label: 'Reset 30 (₹5,999)',
     match: function (t) { return /reset\s*30/.test(t); }
