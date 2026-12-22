@@ -76,8 +76,13 @@
     },
     {
       q: 'Do you work with clients outside India?',
-      a: 'Yes. We coach women across India and internationally.',
+      a: 'Yes. We coach clients across India and internationally.',
       keywords: ['outside india', 'international', 'abroad', 'overseas', 'usa', 'uk', 'canada', 'dubai']
+    },
+    {
+      q: 'Do you coach men too?',
+      a: 'Yes. All our programs are open to men and women of any age. Your nutrition and workout plan is built around your own body, goals and routine.',
+      keywords: [' men', 'men?', 'for men', 'train men', 'coach men', 'for guys', 'for boys', 'gents', 'my husband', 'husband', 'i am a man', "i'm a man", 'i am male', 'male client', 'for male', 'only women', 'only for women', 'women only', 'only ladies', 'only girls']
     },
     {
       q: 'I have a thyroid condition, not PCOS. Can you help?',
