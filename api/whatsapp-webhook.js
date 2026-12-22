@@ -532,10 +532,17 @@ async function handleTemplateButtonReply(from, name, payload) {
   // (not in handleFreeText), so the payment-intent flow has to be called
   // explicitly - otherwise a tap on "Join Reset 60" would only get the
   // generic "someone will follow up" reply and no payment ping.
-  if (/reset\s*(60|45|30)/i.test(text)) {
+  // Also iaaj_flexi_past_clients_v1 "Book my Flexi seat" (Dec 2026) - the
+  // flexi entry in PURCHASE_INTENTS matches it, so it gets the same
+  // WANTS TO PAY flow and payment ping.
+  if (/reset\s*(60|45|30)|\bflexi\b/i.test(text)) {
     await handlePurchaseIntent(from, name, detectPurchaseIntent(text));
     return;
   }
+
+  // iaaj_flexi_past_clients_v1 - the other two buttons.
+  if (text === 'I have a question') { await handleFlexiQuestion_(from, name); return; }
+  if (text === 'Stop promotions') { await handleOptOut(from, name); return; }
 
   // iaaj_reactivation_v1 - true past-client reactivation (that list isn't
   // built yet, see IAAJ_WhatsApp_API_Build.md section 3), kept ready here
@@ -547,6 +554,26 @@ async function handleTemplateButtonReply(from, name, payload) {
   // or a template this webhook doesn't know about yet) - fail safe to a
   // human handoff rather than silence.
   await sendText(from, "Thanks! Someone from the team will follow up with you shortly.");
+}
+
+async function handleFlexiQuestion_(from, name) {
+  const saved = await logToCrm({
+    name: name || '',
+    phone: from,
+    condition: '',
+    qualification: 'QUALIFIED',
+    source: 'Flexi Past Clients Campaign',
+    notes: 'Past client, tapped "I have a question" on the IAAJ Flexi message. Reply the same day.'
+  });
+  await sendText(from, "Sure! Type your question here and our team will reply today.\n\nYou can also see everything about IAAJ Flexi here: https://itsallaboutjourney.com/#flexi");
+  const digits3 = String(from || '').replace(/\D/g, '');
+  await sendTemplate(GAURAV_WHATSAPP_NUMBER, 'iaaj_lead_alert', [
+    'Question - Flexi Past Clients',
+    name || 'unknown',
+    '+' + digits3,
+    'Past client has a question about Flexi' + (saved ? '' : ' - NOT SAVED TO CRM, add manually'),
+    'https://wa.me/' + digits3
+  ]);
 }
 
 async function handleReactivationInterested_(from, name) {
