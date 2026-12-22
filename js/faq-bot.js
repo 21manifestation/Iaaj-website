@@ -11,7 +11,7 @@
     // keywords stay so anyone asking about the Reset bootcamps learns about Flexi.
     {
       q: 'What is IAAJ Flexi?',
-      a: 'Our New Year batch: a 90-day hormonal fat loss group program for women with PCOS, thyroid or stubborn weight. You get your own nutrition and workout plan, daily monitoring (our nutritionist reviews your daily update and replies once a day), weekly plan changes, a monthly progress review and a WhatsApp group with your whole batch. 30 seats, starting 5 January. (The Reset bootcamps have closed.)',
+      a: 'Our New Year batch: a 90-day hormonal fat loss group program for men and women of any age with thyroid, PCOS or stubborn weight. You get your own nutrition and workout plan, daily monitoring (our nutritionist reviews your daily update and replies once a day), weekly plan changes, a monthly progress review and a WhatsApp group with your whole batch. 30 seats, starting 5 January. (The Reset bootcamps have closed.)',
       keywords: ['what is flexi', 'flexi', 'iaaj flexi', 'flexi plan', 'new year batch', 'new year', 'group batch', 'batch', 'what is reset', 'reset 30', 'reset 45', 'reset 60', 'reset', 'bootcamp', 'boot camp'],
       link: { text: 'See IAAJ Flexi', href: 'index.html#flexi' }
     },
