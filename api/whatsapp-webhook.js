@@ -383,7 +383,7 @@ async function sendWelcome(to, name) {
   const firstName = name ? name.split(' ')[0] : 'there';
   await sendButtons(
     to,
-    `Hey ${firstName}! This is the IAAJ team 💛 We help women with PCOS, thyroid and hormonal fat loss with a plan built around their actual body. What are you dealing with?`,
+    `Hey ${firstName}! This is the IAAJ team 💛 We help people with PCOS, thyroid and hormonal fat loss, with a plan built around their actual body. What are you dealing with?`,
     [
       { id: 'cond_pcos', title: 'PCOS / PCOD' },
       { id: 'cond_thyroid', title: 'Thyroid' },
